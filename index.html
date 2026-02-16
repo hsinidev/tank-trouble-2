@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html manifest="offline.appcache">
+    <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-912D4ZR2HV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-912D4ZR2HV');
+</script>
+
+<!-- Robust Anti-Reload (Blocking Live Server) -->
+<script>
+(function() {
+    const block = (m) => console.log("Blocking reload attempt: " + m);
+    try {
+        // Simple override
+        window.location.reload = function() { block("location.reload"); };
+        window.history.go = function() { block("history.go"); };
+        window.location.replace = function() { block("location.replace"); };
+        
+        // Prevent meta refresh
+        const preventRefresh = () => {
+            const refresh = document.querySelector('meta[http-equiv="refresh"]');
+            if (refresh) {
+                console.log("Blocking meta refresh");
+                refresh.remove();
+            }
+        };
+        setInterval(preventRefresh, 1000);
+
+        // Block beforeunload popup if it exists
+        window.addEventListener('beforeunload', (event) => {
+            event.stopImmediatePropagation();
+        }, true);
+
+    } catch(e) { console.error("Reload fix error:", e); }
+})();
+</script>
+
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+        <title>Tank Trouble 2 - Play Online for Free</title>
+    <meta name="description" content="Play Tank Trouble 2 online for free. Unblocked and available on all devices. Experience the best Tank Trouble 2 gameplay now!"> 
+    <meta name="author" content="HSINI">
+
+        <!-- Standardised web app manifest -->
+        <link rel="manifest" href="appmanifest.json" />
+
+        <!-- Allow fullscreen mode on iOS devices. (These are Apple specific meta tags.) -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, minimal-ui" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+        <link rel="apple-touch-icon" sizes="256x256" href="icon-256.png" />
+        <meta name="HandheldFriendly" content="true" />
+
+        <!-- Chrome for Android web app tags -->
+        <meta name="mobile-web-app-capable" content="yes" />
+        <link rel="shortcut icon" sizes="256x256" href="icon-256.png" />
+        <link rel="icon" href="icon-32.png">
+        <!-- All margins and padding must be zero for the canvas to fill the screen. -->
+        <style type="text/css">
+            * {
+                padding: 0;
+                margin: 0;
+            }
+            html,
+            body {
+                background: #000;
+                color: #fff;
+                overflow: hidden;
+                touch-action: none;
+                -ms-touch-action: none;
+            }
+            canvas {
+                touch-action-delay: none;
+                touch-action: none;
+                -ms-touch-action: none;
+            }
+        </style>
+
+        <link href="css/animate.min.css" rel="stylesheet" type="text/css" />
+    
+    <meta property="og:title" content="Tank Trouble 2 - Play Online for Free">
+    <meta property="og:description" content="Play Tank Trouble 2 online for free. Unblocked and available on all devices. Experience the best Tank Trouble 2 gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/tank-trouble-2/">
+    <meta property="og:image" content="https://unlockedgames.io/icons/tank-trouble-2.webp">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Tank Trouble 2",
+  "description": "Play Tank Trouble 2 online for free. Unblocked and available on all devices. Experience the best Tank Trouble 2 gameplay now!",
+  "url": "https://unlockedgames.io/tank-trouble-2/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "image": "https://unlockedgames.io/icons/tank-trouble-2.webp",
+  "thumbnailUrl": "https://unlockedgames.io/icons/tank-trouble-2.webp"
+}</script>
+
+    <meta property="og:title" content="Tank Trouble 2 - Play Online for Free">
+    <meta property="og:description" content="Play Tank Trouble 2 online for free. Unblocked and available on all devices. Experience the best Tank Trouble 2 gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/tank-trouble-2/">
+    <meta property="og:image" content="https://unlockedgames.io/icons/tank-trouble-2.webp">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Tank Trouble 2",
+  "description": "Play Tank Trouble 2 online for free. Unblocked and available on all devices. Experience the best Tank Trouble 2 gameplay now!",
+  "url": "https://unlockedgames.io/tank-trouble-2/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "image": "https://unlockedgames.io/icons/tank-trouble-2.webp",
+  "thumbnailUrl": "https://unlockedgames.io/icons/tank-trouble-2.webp"
+}</script>
+
+    <meta property="og:title" content="Tank Trouble 2 - Play Online for Free">
+    <meta property="og:description" content="Play Tank Trouble 2 online for free. Unblocked and available on all devices. Experience the best Tank Trouble 2 gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/tank-trouble-2/">
+    <meta property="og:image" content="https://unlockedgames.io/icons/tank-trouble-2.webp">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Tank Trouble 2",
+  "description": "Play Tank Trouble 2 online for free. Unblocked and available on all devices. Experience the best Tank Trouble 2 gameplay now!",
+  "url": "https://unlockedgames.io/tank-trouble-2/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "image": "https://unlockedgames.io/icons/tank-trouble-2.webp",
+  "thumbnailUrl": "https://unlockedgames.io/icons/tank-trouble-2.webp"
+}</script>
+
+    <meta property="og:title" content="Tank Trouble 2 - Play Online for Free">
+    <meta property="og:description" content="Play Tank Trouble 2 online for free. Unblocked and available on all devices. Experience the best Tank Trouble 2 gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/tank-trouble-2/">
+    <meta property="og:image" content="https://unlockedgames.io/icons/tank-trouble-2.webp">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Tank Trouble 2",
+  "description": "Play Tank Trouble 2 online for free. Unblocked and available on all devices. Experience the best Tank Trouble 2 gameplay now!",
+  "url": "https://unlockedgames.io/tank-trouble-2/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "HSINI"
+  },
+  "image": "https://unlockedgames.io/icons/tank-trouble-2.webp",
+  "thumbnailUrl": "https://unlockedgames.io/icons/tank-trouble-2.webp"
+}</script>
+
+    <meta property="og:title" content="Tank Trouble 2 - Play Online for Free">
+    <meta property="og:description" content="Play Tank Trouble 2 online for free. Unblocked and available on all devices. Experience the best Tank Trouble 2 gameplay now!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unlockedgames.io/tank-trouble-2/">
+    <meta property="og:image" content="https://unlockedgames.io/icons/tank-trouble-2.webp">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "SoftwareApplication"
+  ],
+  "name": "Tank Trouble 2",
+  "description": "Play Tank Trouble 2 online for free. Unblocked and available on all devices. Experience the best Tank Trouble 2 gameplay now!",
+  "url": "https://unlockedgames.io/tank-trouble-2/",
+  "applicationCategory": "Game",
+  "operatingSystem": "Any",
+  "genre": "Arcade",
+  "inLanguage": "en",
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Person",
+    "name": "HSINI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "hsinidev"
+  },
+  "image": "https://unlockedgames.io/icons/tank-trouble-2.webp",
+  "thumbnailUrl": "https://unlockedgames.io/icons/tank-trouble-2.webp"
+}</script>
+</head>
+    <script type="application/javascript" src="/js/main.js"></script>
+    <body onload="check();">
+        <script>
+            // Issue a warning if trying to preview an exported project on disk.
+            (function () {
+                // Check for running exported on file protocol
+                if (window.location.protocol.substr(0, 4) === "file") {
+                    alert("Exported games won't work until you upload them. (When running on the file:/// protocol, browsers block many features from working for security reasons.)");
+                }
+            })();
+        </script>
+
+        <!-- The canvas must be inside a div called c2canvasdiv -->
+        <div id="c2canvasdiv">
+            <!-- The canvas the project will render to.  If you change its ID, don't forget to change the
+		ID the runtime looks for in the jQuery events above (ready() and cr_sizeCanvas()). -->
+            <canvas id="c2canvas" width="965" height="644">
+                <!-- This text is displayed if the visitor's browser does not support HTML5.
+			You can change it, but it is a good idea to link to a description of a browser
+			and provide some links to download some popular HTML5-compatible browsers. -->
+                <h1>
+                    Your browser does not appear to support HTML5. Try upgrading your browser to the latest version. <a href="http://www.whatbrowser.org">What is a browser?</a>
+                </h1>
+            </canvas>
+        </div>
+
+        <script src="js/eb14e23ad0e87289c77974272595d71e7b61790f.js"></script>
+        <script src="js/c2runtime.js"></script>
+        <script>
+            // Start the Construct 2 project running on window load.
+            jQuery(document).ready(function () {
+                // Create new runtime using the c2canvas
+                cr_createRuntime("c2canvas");
+            });
+
+            // Pause and resume on page becoming visible/invisible
+            function onVisibilityChanged() {
+                if (document.hidden || document.mozHidden || document.webkitHidden || document.msHidden) cr_setSuspended(true);
+                else cr_setSuspended(false);
+            }
+
+            document.addEventListener("visibilitychange", onVisibilityChanged, false);
+            document.addEventListener("mozvisibilitychange", onVisibilityChanged, false);
+            document.addEventListener("webkitvisibilitychange", onVisibilityChanged, false);
+            document.addEventListener("msvisibilitychange", onVisibilityChanged, false);
+
+            if (navigator.serviceWorker && navigator.serviceWorker.register) {
+                // Register an empty service worker to trigger web app install banners.
+                navigator.serviceWorker.register("sw.js", { scope: "./" });
+            }
+        </script>
+    
+<!-- SEO CONTENT (Hidden) -->
+<div class="seo-generated-content" style="display:none; visibility:hidden;">
+<h2>Welcome to Tank Trouble 2</h2>
+
+<h3>Game Overview</h3>
+Tank Trouble 2 is a fast-paced, action-packed browser game where you control a tank as it navigates through various levels, destroying enemy tanks while avoiding obstacles and collecting power-ups.
+
+The objective of the game is to destroy all enemy tanks within a set time limit. The game features different types of levels, each with unique challenges and enemies. Players can upgrade their tanks as they progress through the game, unlocking new abilities and improving existing ones.
+
+<h3>How to Play</h3>
+To play Tank Trouble 2, follow these steps:
+• <p>Click on the "Start" button to begin the game.</p>
+• Use the arrow keys or your mouse to control the tank's movement.
+• Avoid collisions with enemy tanks and other obstacles.
+• Collect power-ups, such as fuel, armor, and speed boosts, to gain an advantage over your opponents.
+• Destroy all enemy tanks within the time limit to earn points.
+
+<h3>Controls</h3>
+The game features a simple control scheme:
+• Left and right arrow keys: Move left and right
+• Up arrow key: Jump
+• Space bar: Fire tank's cannon
+
+<ol>
+<li>Left arrow key (L): Move left
+<li>Right arrow key (R): Move right
+<li>Up arrow key (U): Jump
+<li>Space bar (S): Fire tank's cannon
+<li>A / D keys: Boost or slow down the tank
+<li>Square / Caps lock keys: Switch between different types of tanks
+</ol>
+
+<h3>Tips and Tricks for Success</h3>
+Here are some tips to help you improve your gameplay:
+• <p>Know the enemy tanks' movements and patterns.</p>
+• <p>Use your power-ups wisely, as they can give you a significant advantage or hinder your progress.</p>
+• <p>Upgrade your tank regularly to increase its damage output and speed.</p>
+• <p>Practice, practice, practice! The more you play, the better you'll get at controlling your tank and avoiding obstacles.</p>
+
+<h3>Why You Should Play Tank Trouble 2</h3>
+Tank Trouble 2 is an excellent choice for anyone looking for a fun and challenging browser game. Here are some reasons why:
+• <p>Easy to learn, but hard to master.</p>
+• <p>Fast-paced action with a sense of urgency.</p>
+• <p>Endless levels to explore and defeat enemies.</p>
+• <p>Regular updates with new content and features.</p>
+• <p>A great way to relax and pass the time.</p>
+
+<h3>Getting Started</h3>
+To get started, simply click on the "Tank Trouble 2" icon in your browser toolbar. You can also download the game from our website if you prefer. Once you've downloaded the game, follow the prompts to start playing.
+
+<h3>Join the Tank Trouble 2 Community</h3>
+We have a active community of players who share tips, strategies, and feedback on the game. Join us today and become part of the Tank Trouble 2 family!
+
+<h2>Conclusion</h2>
+
+Tank Trouble 2 is a highly engaging and challenging browser game that offers hours of fun and entertainment. With its simple controls, unique gameplay mechanics, and endless levels to explore, it's a great choice for anyone looking for a new and exciting gaming experience. So why wait? Start playing Tank Trouble 2 today!
+</div>
+</body>
+</html>
